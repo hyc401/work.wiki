@@ -1,0 +1,1 @@
+Today, we add some points to the covid19 maps.
